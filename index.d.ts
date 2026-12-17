@@ -1,4 +1,4 @@
-/**
+/*
 * @license Apache-2.0
 *
 * Copyright (c) 2026 The Stdlib Authors.
@@ -16,34 +16,38 @@
 * limitations under the License.
 */
 
-'use strict';
+// TypeScript Version: 4.1
+
+/// <reference types="https://cdn.jsdelivr.net/gh/stdlib-js/types@esm/index.d.ts"/>
+
+import { float64ndarray, typedndarray } from '@stdlib/types/ndarray';
 
 /**
-* Compute the standard deviation of a one-dimensional double-precision floating-point ndarray, ignoring `NaN` values.
+* Computes the standard deviation of a one-dimensional double-precision floating-point ndarray, ignoring `NaN` values.
 *
-* @module @stdlib/stats-base-ndarray-dnanstdev
+* ## Notes
+*
+* -   The function expects the following ndarrays:
+*
+*     -   a one-dimensional input ndarray.
+*     -   a zero-dimensional ndarray specifying the degrees of freedom adjustment.
+*
+* @param arrays - array-like object containing ndarrays
+* @returns standard deviation
 *
 * @example
 * var Float64Vector = require( '@stdlib/ndarray-vector-float64' );
 * var Float64Tensor0D = require( '@stdlib/ndarray-tensor0d-float64' );
-* var dnanstdev = require( '@stdlib/stats-base-ndarray-dnanstdev' );
 *
-* // Define a one-dimensional input ndarray:
 * var x = new Float64Vector( [ 1.0, -2.0, NaN, 2.0 ] );
-*
-* // Specify the degrees of freedom adjustment:
 * var correction = new Float64Tensor0D( 1.0 );
 *
-* // Compute the standard deviation:
 * var v = dnanstdev( [ x, correction ] );
 * // returns ~2.0817
 */
-
-// MODULES //
-
-var main = require( './main.js' );
+declare function dnanstdev( arrays: [ float64ndarray, typedndarray<number> ] ): number;
 
 
 // EXPORTS //
 
-module.exports = main;
+export = dnanstdev;

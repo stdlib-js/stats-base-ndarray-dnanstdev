@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
 -   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`b3a89b3`](https://github.com/stdlib-js/stdlib/commit/b3a89b34ff88ab37505ec8493de1482c872ad487) - **docs:** update `stats/base/ndarray/dnanstdev` to use `Float64Tensor0D` [(#17567)](https://github.com/stdlib-js/stdlib/pull/17567) _(by yashkakkar3)_
